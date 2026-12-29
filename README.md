@@ -30,15 +30,15 @@ ACSC Information Security Manual (ISM) / Essential Eight web hardening and Austr
 ## 2. Quick Start (Zero-Dependency CLI)
 
 ```bash
-python scanner.py https://ag.tavardt.com/au/
-python scanner.py https://ag.tavardt.com/au/ --markdown --strict
+python scanner.py https://your-site.com.au
+python scanner.py https://your-site.com.au --markdown --strict
 ```
 
 ```text
 ==============================================================
   TAVARDT: HTTP Security & ACSC ISM & APP 11 Auditor
 ==============================================================
-  Target: https://ag.tavardt.com/au/
+  Target: https://your-site.com.au
   Score:  [####################] 100/100 (Grade A+)
   Status: COMPLIANT (>= 80)
 ==============================================================
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: TAVARDT-Australia/security-headers-acsc-ism-auditor@v1
         with:
-          target: https://ag.tavardt.com/au/
+          target: https://your-site.com.au
           strict: "true"
           format: "markdown"
 ```
@@ -100,7 +100,7 @@ Run the GitHub Action with `strict: "true"` or execute `python scanner.py https:
 ## Useful Links
 
 * **Free Web Analyser:** https://tools.tavardt.com/au/security-headers-check/
-* **Corporate Portal:** https://ag.tavardt.com/au/
+* **Corporate Portal:** https://your-site.com.au
 * **Technical Contact:** https://ag.tavardt.com/au/contact/
 
 ***
