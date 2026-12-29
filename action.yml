@@ -1,5 +1,5 @@
-name: "TAVARDT: HTTP Security & ACSC ISM & APP 11 Auditor"
-description: "Audits HTTP security headers against ACSC ISM and Privacy Act APP 11."
+name: "TAVARDT: Australian ACSC ISM & APP 11 HTTP Security Auditor"
+description: "Assesses Australian sites for ACSC ISM HTTP hardening, APP 11 safeguards, CSP, and banner minimisation."
 author: "TAVARDT"
 branding:
   icon: "shield"
