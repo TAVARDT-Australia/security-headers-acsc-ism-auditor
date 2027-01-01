@@ -109,4 +109,4 @@ Run the GitHub Action with `strict: "true"` or execute `python scanner.py https:
 
 Distributed under the MIT Licence. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
